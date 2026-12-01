@@ -11,6 +11,9 @@ https://github.com/DRYTRIX/TimeTracker/
 ### Version
 <= 5.18.4
 
+### CWE
+CWE-862: Missing Authorization
+
 ## Summary
 
 `POST /api/v1/invoices/<invoice_id>/send-peppol` in `app/routes/api_v1_invoices.py` is the API-token-authenticated twin of the session-based web route `POST /invoices/<invoice_id>/send-peppol`. The web route checks that the requester is an admin or the invoice's owner (`invoice.created_by == current_user.id`) before calling the Peppol send service. The API route loads the invoice by ID and calls the same service directly with no such check. Any user holding an API token with the `write:invoices` scope, a routine non-admin scope, can trigger a Peppol e-invoicing submission of any other user's or team's invoice by ID.
@@ -92,6 +95,9 @@ Add the same ownership check already present in `send_invoice_peppol_route` to `
 
 ### Version
 <= 5.19.0
+
+### CWE
+CWE-862: Missing Authorization
 
 ## Summary
 
