@@ -5,8 +5,11 @@ https://github.com/DataLinkDC/dinky/
 ## Disclosure
 
  - 25 Oct 2026 - reported via https://github.com/DataLinkDC/dinky/security/advisories/GHSA-g63f-ppcv-qfpc
- - 30 Nov 2026 - maintainer confirmed and fixed, merged as #4600 (dev, 1.3.0) and #4601 (1.2, 1.2.6); no CVE requested, advisory stays unpublished and private to the repository
+ - 30 Nov 2026 - maintainer confirmed and fixed, merged as #4600 (dev, 1.3.0) and #4601 (1.2, 1.2.6); 
  - 1 Dec 2026 - disclosed
+
+<img width="1010" height="563" alt="image" src="https://github.com/user-attachments/assets/19660548-98b4-47d5-a173-5e47b9a2bab7" />
+
 
 ### Version
 <= 1.2.5
