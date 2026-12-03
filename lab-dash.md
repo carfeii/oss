@@ -7,6 +7,9 @@ https://github.com/AnthonyGress/lab-dash/
  - 5 Nov 2026 - reported via https://github.com/AnthonyGress/lab-dash/security/advisories/GHSA-w73g-wm5g-4j84
  - 1 Dec 2026 - fixed in v2, submission accepted
 
+ <img width="1085" height="1107" alt="image" src="https://github.com/user-attachments/assets/0e66903d-19f5-45fe-9bcb-762b2680d1ac" />
+
+
 ### Version
 <= 1.3.8
 
