@@ -79,3 +79,8 @@ CWE-862: Missing Authorization
 ## Disclosure
  - 4 Nov 2026 - opened https://github.com/gotson/komga/security/advisories/GHSA-9gjx-669m-v924
  - 4 Nov 2026 - closed without comments/reason
+
+
+<img width="1281" height="1348" alt="image" src="https://github.com/user-attachments/assets/7e78c514-66d4-4d60-9d75-fcf114ec4258" />
+<img width="1296" height="1329" alt="image" src="https://github.com/user-attachments/assets/69b36721-4a4c-465b-ba29-6575f6db0524" />
+
