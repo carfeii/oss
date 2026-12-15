@@ -57,3 +57,7 @@ CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:L/A:N (5.4, Medium)
 ## Disclosure
  - 15 Nov 2026 - opened https://github.com/kcal-app/kcal/security/advisories/GHSA-g582-75cj-w472
  - 15 Nov 2026 - closed without comments/reason
+
+<img width="1123" height="1268" alt="image" src="https://github.com/user-attachments/assets/ee61a3be-03e5-401b-a2b0-a4b7321a0bc0" />
+<img width="980" height="967" alt="image" src="https://github.com/user-attachments/assets/bc05e40b-7eb3-4aad-af4b-04d474264cf8" />
+
