@@ -8,6 +8,9 @@ https://github.com/rogerbinns/apsw
  - 28 Dec 2026 - maintainer opened [issue #651](https://github.com/rogerbinns/apsw/issues/651) covering this whole class of problem and fixed all occurrences in commit [40d648f](https://github.com/rogerbinns/apsw/commit/40d648fa602443aba2ad6bb867d3e53e3de2871d); the fix ships in the next APSW release
  - 28 Dec 2026 - disclosed
 
+<img width="1145" height="347" alt="image" src="https://github.com/user-attachments/assets/9acce378-efdb-46de-ab9e-de64e571f831" />
+
+
 ### Version
 
 3.55.0.0 and 3.54.1.0 (tested); fixed on master in 40d648f, next release
