@@ -7,6 +7,8 @@ https://github.com/redimp/otterwiki
  - 23 Dec 2026 - reported via https://github.com/redimp/otterwiki/security/advisories/GHSA-rf8c-m3mh-6795
  - 23 Dec 2026 - fixed in commit [ee54cff](https://github.com/redimp/otterwiki/commit/ee54cff7a66d77c560f312072ce85f68522186d2), released in [v2.28.2](https://github.com/redimp/otterwiki/releases/tag/v2.28.2); advisory closed without publication
  - 28 Dec 2026 - disclosed
+<img width="884" height="974" alt="image" src="https://github.com/user-attachments/assets/75d0bcbf-62d9-4672-999f-0a2de5d7ca73" />
+
 
 ### Version
 
