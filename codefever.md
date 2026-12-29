@@ -4,10 +4,13 @@ https://github.com/PGYER/codefever
 
 ## Disclosure
 
- - 22 Oct 2026 - reported through a GitHub private security advisory
+ - 22 Oct 2026 - reported through a GitHub private security advisory https://github.com/PGYER/codefever/security/advisories/GHSA-92g8-h469-c5h2
  - 23 Oct 2026 - advisory closed by maintainer, not published
  - 17 Nov 2026 - the `keyword` value is now quoted with `escapeshellarg()` in commit [3b7fc8d](https://github.com/PGYER/codefever/commit/3b7fc8d72673bf2d6dff6436d27967143bc14b90) ("Quote Git shell operands and reject injected options")
  - 29 Dec 2026 - disclosed
+
+<img width="1004" height="788" alt="image" src="https://github.com/user-attachments/assets/ef49f31b-8fee-46dc-b3b5-aad37959d1cc" />
+
 
 ### Version
 
