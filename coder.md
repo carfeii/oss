@@ -10,6 +10,8 @@ https://github.com/coder/coder
  - 18 Dec 2026 - followed up by email again
  - 29 Dec 2026 - disclosed, no response to the advisory
 
+<img width="1127" height="427" alt="image" src="https://github.com/user-attachments/assets/458f3eaf-9ad0-4907-84b4-fc45c120804a" />
+
 ### Version
 
 `main` at commit `8bf271c5030fdc0cd06ab1d3c0f5714712a1c8d5` (2026-08-28). The code was never part of a tagged release.
