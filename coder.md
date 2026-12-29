@@ -4,7 +4,7 @@ https://github.com/coder/coder
 
 ## Disclosure
 
- - 29 Aug 2026 - reported through a GitHub private security advisory
+ - 29 Aug 2026 - reported through a GitHub private security advisory https://github.com/coder/coder/security/advisories/GHSA-f625-c2fx-7r8f
  - 30 Aug 2026 - the affected file `coderd/mcp_ssrf.go` was removed on `main` in commit [d6b67e8](https://github.com/coder/coder/commit/d6b67e8e31) (#28242), which moved MCP traffic to the `coder/safedial` guard; that guard handles the NAT64 well-known prefix, 6to4 and Teredo
  - 17 Oct 2026 - followed up by email to the security team
  - 18 Dec 2026 - followed up by email again
