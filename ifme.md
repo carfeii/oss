@@ -9,6 +9,9 @@ https://github.com/ifmeorg/ifme
  - 30 Dec 2026 - advisory closed by the maintainer with the comment "Already fixed!", not published, no CVE
  - 30 Dec 2026 - disclosed
 
+<img width="1166" height="1068" alt="image" src="https://github.com/user-attachments/assets/2f00490d-f17d-40e3-a66a-749525fff165" />
+
+
 ### Version
 
 Tested on v10.5.8 (commit `a9fccea784d68ad71d9342c6ebc36773fd88f1bf`). Fixed in v10.10.2.
@@ -159,6 +162,8 @@ CWE-862: Missing Authorization
  - 30 Dec 2026 - advisory closed by the maintainer at 06:08 UTC with the comment "Already resolved!", not published, no CVE
  - 30 Dec 2026 - fixed on `main` at 06:14 UTC in commit [a8d4698](https://github.com/ifmeorg/ifme/commit/a8d4698638) ([#2590](https://github.com/ifmeorg/ifme/pull/2590), "Add authorization check to comment creation"), released in v10.10.4
  - 30 Dec 2026 - disclosed
+
+<img width="1026" height="986" alt="image" src="https://github.com/user-attachments/assets/5a9611ac-f90c-4164-bf8c-a1751b480147" />
 
 ### Version
 
