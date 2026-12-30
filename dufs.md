@@ -7,8 +7,10 @@ https://github.com/sigoden/dufs
  - 21 Dec 2026 - reported through a GitHub private security advisory https://github.com/sigoden/dufs/security/advisories/GHSA-rfcp-m58w-4647
  - 21 Dec 2026 - maintainer replied "Thanks for the report. We've fixed this in PR #827." Fixed in [#827](https://github.com/sigoden/dufs/pull/827) ("fix(log): escape user-controlled values in logs", commit [bea5278](https://github.com/sigoden/dufs/commit/bea527894c)), released in v0.48.0 on 22 Dec 2026
  - 22 Dec 2026 - advisory closed, not published, no CVE
- - 22 Dec 2026 - asked in the advisory for it to be published instead of closed, no response
  - 30 Dec 2026 - disclosed
+   
+<img width="1013" height="841" alt="image" src="https://github.com/user-attachments/assets/46f1ab5c-1cd3-4e2c-b376-d3096f52c18c" />
+
 
 ### Version
 
