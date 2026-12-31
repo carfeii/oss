@@ -8,6 +8,9 @@ https://github.com/kovidgoyal/kitty
  - 31 Dec 2026 - maintainer replied "Thanks, fixed in master." Fixed in commit [247ac92](https://github.com/kovidgoyal/kitty/commit/247ac92e6a76c30a9276dd8af2fcfda6ce0e45a8) ("ssh kitten: Do not send saved password and TOTP codes to jump hosts"), followed by [8024699](https://github.com/kovidgoyal/kitty/commit/8024699428) ("ssh kitten: Make autofill of saved secrets more robust"). Not yet in a tagged release at the time of writing (latest release v0.51.1)
  - 1 Jan 2027 - disclosed
 
+<img width="968" height="441" alt="image" src="https://github.com/user-attachments/assets/b6e6faad-6bbf-423f-93c6-a1209475e7f4" />
+
+
 ### Version
 
 Tested on kitty 0.51.1 (tag v0.51.1, commit `1dadc7931b7ccfa1b05d2fbe044e1c094e766862`, official Linux x86_64 binary). Fixed on master in commit `247ac92`.
